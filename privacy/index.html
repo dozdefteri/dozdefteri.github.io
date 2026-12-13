@@ -160,6 +160,8 @@
         ? 'Gizlilik Politikası • Son güncelleme: 13 Aralık 2026'
         : 'Privacy Policy • Last updated: December 13, 2026';
     }
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    if (urlLang === 'en' || urlLang === 'tr') setLang(urlLang);
   </script>
 </body>
 </html>
